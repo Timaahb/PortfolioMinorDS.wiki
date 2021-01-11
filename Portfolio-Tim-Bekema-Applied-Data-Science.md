@@ -30,7 +30,7 @@ Om het model goed te kunnen controleren wordt er getoetst op 'Precision', 'Recal
 
 **Afbeelding evaluatie 234**
 
-##Visualizing the outcome of a mode
+## Visualizing the outcome of a mode
 Om duidelijk te maken hoe zo een beslisboom uit het Random Forest eruit ziet heb ik een willekeurige boom genomen. De features die gebruikt worden en de stappen die het model maakt zijn makkelijk te volgen. Dit is ook uit te leggen aan mogelijke eindgebruikers. Daardoor is deze methode geen black box. Wat een van de voorwaarde is van de opdrachtgever. 
 **AFBEELDING BOOM**  
 
