@@ -23,6 +23,7 @@ Het Random Forest ensemble heeft veel verschillende hyperparameters. Deze kunnen
 Het model is getraind met StratifiedKfold. Dit is een vorm van Cross-Validation. Dit zorgt ervoor dat er verschillende 'folds' bestaan. Elke 'fold' heeft ongeveer dezelfde hoeveelheid aantallen in de verschillende categorieën. De categorieën waar meer gegevens in zitten worden hierdoor gebalanceerd.
 Op elke fold wordt het model getraind en gevalideerd. Om zeker te zijn dat er geen onbetrouwbare resultaten uitkomen. 
 
+## Evaluating the model
 
   
 # Domain knowledge
