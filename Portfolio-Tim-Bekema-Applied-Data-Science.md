@@ -1,1 +1,15 @@
-Welcome to the PortfolioMinorDS wiki!
+# Inhoud
+
+# DataCamp
+
+# Project OrthoEyes
+
+# Predictive analysis
+
+# Domain knowledge
+
+# Data preprocessing
+
+# Communication
+
+# Reflection
