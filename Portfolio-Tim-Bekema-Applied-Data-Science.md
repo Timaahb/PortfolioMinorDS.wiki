@@ -24,8 +24,11 @@ Het model is getraind met StratifiedKfold. Dit is een vorm van Cross-Validation.
 Op elke fold wordt het model getraind en gevalideerd. Om zeker te zijn dat er geen onbetrouwbare resultaten uitkomen. 
 
 ## Evaluating the model
+Om het model goed te kunnen controleren wordt er getoetst op 'Precision', 'Recall', en 'Accuracy'. Waarbij 'Precision' belangrijk is voor het domeinprobleem. Met een precisie van 1.0 worden namelijk alleen personen die ook echt patiënt zijn geclassificeerd als patiënt. Deze evaluatie is gemaakt op de aparte test set. Deze is nog nooit gezien door het model. Deze resultaten worden vergeleken met de resultaten van andere projectgenoten. 
 
-  
+**Afbeelding evaluatie 1234**
+
+**Afbeelding evaluatie 234**
 # Domain knowledge
 
 # Data preprocessing
