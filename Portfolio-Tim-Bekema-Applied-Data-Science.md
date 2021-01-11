@@ -6,8 +6,25 @@
 
 # Predictive analysis
 
-## Selecting a Model
 
+## Selecting a Model
+Uit het paper van Tony en Jeroen was een van de opmerkingen dat er te weinig was gekeken naar andere mogelijke State-of-the-Art ensemble methodes. Daaruit heeft de projectgroep gekozen om deze ensembles zelf te implementeren om dit vervolgens te vergelijken met het huidige OR-Ensemble. Ik nam de taak van het Random Forest op mij. Dit is een van de methodes die beschreven stond in de oude paper.
+
+Het Random Forest model is een classifier die gebruikt maakt van verschillende beslisbomen. Deze beslisbomen zijn opgebouwd uit verschillende features. Het algoritme moet het verschil zien tussen de controle groep en de patiënten groep. Random Forest kan op een verklaarbare manier laten zien hoe het aan haar voorspelling komt. 
+
+De beslisbomen die uit het Random Forest komen zijn niet allemaal hetzelfde. Alle uitslagen van het Random Forest worden omgezet naar één definitieve uitslag. Dit maakt het model betrouwbaarder dan een enkele beslisboom. 
+
+https://builtin.com/data-science/random-forest-algorithm#how
+
+## Configuring a model
+Het Random Forest ensemble heeft veel verschillende hyperparameters. Deze kunnen allemaal geoptimaliseerd worden. Om dit handmatig te doen duurt vrij lang. Gelukkig heeft SkLearn een ingebouwde methode om op de meest optimale hyperparameters te komen. Hiervoor heb ik gebruik gemaakt van RandomizedSearchCV uit sklearn.model_selection. Ik heb vervolgens alle hyperparameters opgeschreven (**LINKEN NAAR AFBEELDING**). RandomizedSearchCV zoekt vervolgens naar de combinatie die de meest optimale resultaten teruggeeft. Deze heb ik vervolgens toegepast op het daadwerkelijke model. (**Model hyperparameters laten zien**)
+
+## Training the Model
+Het model is getraind met StratifiedKfold. Dit is een vorm van Cross-Validation. Dit zorgt ervoor dat er verschillende 'folds' bestaan. Elke 'fold' heeft ongeveer dezelfde hoeveelheid aantallen in de verschillende categorieën. De categorieën waar meer gegevens in zitten worden hierdoor gebalanceerd.
+Op elke fold wordt het model getraind en gevalideerd. Om zeker te zijn dat er geen onbetrouwbare resultaten uitkomen. 
+
+
+  
 # Domain knowledge
 
 # Data preprocessing
