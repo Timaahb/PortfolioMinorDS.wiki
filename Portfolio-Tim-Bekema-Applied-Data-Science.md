@@ -30,6 +30,7 @@ het Random Forest scoort ook heel hoog. Iets beter dan het Or-ensemble op de tes
 Daarnaast heb ik veel geleerd het afgelopen halfjaar. Ik baal wel dat ik toch achter liep op de wiskunde. Waardoor het moeilijker was om alles in één keer te begrijpen. 
 
 ## Conclusions
+Na het toevoegen en vinden van verschillende features die nog niet waren gebruikt in de vorige onderzoeken, scoorde het OR-ensemble heel hoog. Vervoglens hebben wij de andere modellen uit de vorige paper van Tony en Jeroen ook toegepast. Daarvoor zijn de optimale hyperparameters gevonden. Bijna alle modellen bleken slechter te werken dan het OR-ensemble. Het Random Forest ging als laatste door de test data. Deze bleek, onverwachts, net iets beter te werken dan het OR-ensemble. Hoe dit precies komt hebben wij geen verder onderzoek naar gedaan. Misschien iets voor komende jaren.
 
 
 ## Planning
