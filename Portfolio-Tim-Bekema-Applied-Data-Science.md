@@ -1,5 +1,18 @@
 # Inhoud
+
+
+- [Research Project: OrthoEyes](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#research-project-orthoeyes)
+
 - [Predictive Analysis](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#predictive-analysis)
+
+- [Domain knowledge](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#domain-knowledge)
+
+- [Data preprocessing](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#data-preprocessing)
+
+- [Communication](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#communication)
+
+- [Reflection](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#reflection)
+
 
 
 # DataCamp
@@ -85,6 +98,18 @@ Omdat het doel van het model is om het ooit toe te kunnen passen in wachtkamers 
 De eerste periode van het project bestond vooral uit literatuur onderzoek. Dit om het probleemdomein te verkennen. Zoals eerder genoemd het geen van ons alle verstand van het medische aspect. Onderstaand een literatuurlijst die ik gelezen heb. 
 
 **Plaats lijst**
+
+[Outlier Detection in Logistic Regression: A Quest for Reliable Knowledge from Predictive Modeling and Classification](https://pdfs.semanticscholar.org/6712/7a1c5131218518225822067da0370bfc578f.pdf)
+
+[Introduction To Random Forest Classifier And Step By Step Sklearn Implementation](https://programmerbackpack.com/introduction-to-random-forests-classifier-and-step-by-step-sklearn-implementation/)
+
+De 3 voorgaande papers, inclusief de papar van Tony en Jeroen 
+
+[One-Sided Clissification for Interpretable Predictions](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/ortho.pdf)
+
+[Kinematic analysis of shoulder motion for diagnostic purposes ](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/paper_ortho_eyes2018-2019.pdf)
+
+[Kinematic analysis of shoulder motion for diagnostic purposes 2](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Ortho_Eyes_Paper.pdf)
 
 ## Explanation of Terminology
 Zoals eerder genoemd is het belangrijk voor onze projectgroep om te weten hoe een schouder fungeert. Daardoor zijn verschillende afbeeldingen om dit duidelijk te maken. Bijvoorbeeld de term  'Scapula' en 'Supraspinatus' werden vaak genoemd door de fysiotherapie studenten en Juriaan. Dit zijn latijnse namen om bepaalde onderdelen van de schouder te benoemen. 
