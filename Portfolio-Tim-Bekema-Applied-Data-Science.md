@@ -93,14 +93,16 @@ Er wordt in het rapport ook veel gesproken over het OR-ensemble. Dit is een mode
 # Data preprocessing
 
 ## Data exploration
+Nadat we de data ontvangen hadden zijn we natuurlijk de data gaan onderzoeken. In de OrthoEyez library stond al een script waardoor wij de bewedingen van de oefeningen kunnen zien. De data bestond uit locatie data met als tijdswaarde een frame. Met het script was het mogelijk de locatiedata per frame te visualiseren. Hierdoor kregen wij een duidelijk beeld wat voor oefeningen de onderzochte groepen deden. Als snel bleek hieruit dat er geen vast protocol afgesproken was tussen de verschillende groepen. Zo bleek dat een bepaalde groep veel meer oefeningen had gedaan dan de andere. De schaal was ook niet het zelfde bij elke oefening. Ook is de lengte van de personen van belang. Als niet elke persoon even lang is kunnen sommige features een verkeerde uitslag geven. Door deze bevinden is de data geschaald en getransformeerd zodat er een uniforme dataset is. 
 
-## Data cleansing
-
-## Data preparation
+Ook was beschikking tot Euler hoeken. Dit was data over de draaiing van de sensoren. Uiteindelijk hebben wij ervoor gekozen om die data niet toe te passen in het model. Er zate namelijk kleine foutjes in de berekening. Ook was voor sommige projectleden, waaronder ikzelf, het moeilijk om het principe van **Euler**hoeken te begrijpen. 
 
 ## Data explanation
+De data die wij gebruiken voor het OR-Ensemble is de locatie data. Dit komt uit een txt. bestand. 
+De data is verdeeld in een X, Y en Z as. Dit is ook duidelijk te zien in de visualisatie. 
+De patiënten hebben een aantal oefeningen gedaan; Abduction (AB), Anteflexion (AF), Retroflexion (RF) en Exo-Endo-rotation Low (EL). Wij hebben goed kunnen kijken wat al deze oefeningen doen. Zelfs hebben we zo ook na gedaan. Zo moeilijk zijn ze niet :). 
 
-## Data visualization (exploratory)
+## Data visualization
 
 
 
