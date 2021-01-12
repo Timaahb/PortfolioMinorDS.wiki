@@ -71,8 +71,15 @@ Om duidelijk te maken hoe zo een beslisboom uit het Random Forest eruit ziet heb
 # Domain knowledge
 
 ## Introduction of the subject field
+Een van de moeilijke delen van dit project was het probleemdomein. Dit was namelijk medisch. Geen van de projectleden heeft een medische achtergrond. Laat staan de anatomie van een schouder kennen. Gelukkig had Tony hier wel kennis over. Ook worden wij hierdoor geholpen door de studenten fysiotherapie. Ook zij hebben ons goede tips gegeven over het schoudergewricht. 
+
+Omdat het doel van het model is om het ooit toe te kunnen passen in wachtkamers moet de uitslag van een model ook te verklaren zijn. Een black box model is niet gewenst. De artsen weten dan niet weer de uitslag vandaan komt. Dit gaf ook een extra laag aan het probleemdomein. 
+
 
 ## Literature research
+De eerste periode van het project bestond vooral uit literatuur onderzoek. Dit om het probleemdomein te verkennen. Zoals eerder genoemd het geen van ons alle verstand van het medische aspect. Onderstaand een literatuurlijst die ik gelezen heb. 
+
+**Plaats lijst**
 
 ## Explanation of Terminology, jargon and definitions
 
