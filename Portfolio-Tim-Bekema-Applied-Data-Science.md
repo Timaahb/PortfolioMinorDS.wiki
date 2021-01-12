@@ -145,8 +145,10 @@ Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon ge
 ## Presentations 
 
 [Week 3](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Week%203%20presentation.pptx)
+
 [Week 8](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Ortho%20eyes%20Monthly%20pres%20W8.pptx)
-Week 18
+
+[Week 18](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Week%20na%20vakantie%20presentation%20(4-1).pptx)
 
 
 ## Writing paper
