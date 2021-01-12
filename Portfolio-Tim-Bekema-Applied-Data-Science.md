@@ -119,8 +119,9 @@ Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon ge
 # Communication
 
 ## Presentations 
-Week 3
-Week 8
+
+[Week 3](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Week%203%20presentation.pptx)
+[Week 8](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Ortho%20eyes%20Monthly%20pres%20W8.pptx)
 Week 18
 
 
