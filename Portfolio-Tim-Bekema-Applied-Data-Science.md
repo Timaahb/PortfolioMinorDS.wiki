@@ -5,10 +5,32 @@
 # Research Project: OrthoEyes
 
 ## Task Definition
+Het project OrthoEyez loopt al een aantal jaar. Elk jaar wordt het onderzoek verbeterd en worden er nieuwe bevindingen gedaan. Dit jaar was het de beurt aan mij en de projectgroep. Om te beginnen hebben we een hoofdvraag en een aantal deelvragen opgesteld. Deze hebben wij beantwoord in het rapport.
+
+De hoofdvraag dit jaar was: 
+Welke modellen kunnen toegevoegd worden aan het huidige OR-ensemble om het identificeren van patiënten te verbeteren, met de bestaande data van het Flock of Birds systeem? 
+
+Hieruit zijn verschillende subvragen opgesteld: 
+
+Op basis van het Flock of Birds systeem, welke features zijn te gebruiken voor het classificeren van schouderblessures in het perspectief van een fysiotherapeut 
+
+Op basis van het Flock of Birds systeem, welke features zijn te gebruiken voor het classificeren van schouderblessures in het perspectief van een data scientist
+
+Wat is de toegevoegde waarde van de parameters die gekozen zijn in het oorspronkelijke OR-ensemble
+
+Welke classificatie modellen passen het best bij de gekozen features
+
+Hoe ontwijken verschillende patiënten verschillende oefeningen  en hoe is dit te zien in de dataset.
+
 
 ## Evalution
+Uit het onderzoek blijkt dat het OR-ensemble een ontzettend goede oplossing is voor dit probleem. Vooral met behulp van de hyperparameter f (wordt besproken in het rapport) zijn de resultaten erg veelbelovend. 
+het Random Forest scoort ook heel hoog. Iets beter dan het Or-ensemble op de test set. Aangezien er heel weinig data is vind ik dit zelf niet zo veel zeggen. In de toekomst hoop ik dat er voor dit project meer data vrijkomt. Zodat de modellen nog beter en betrouwbaarder zijn. 
+
+Daarnaast heb ik veel geleerd het afgelopen halfjaar. Ik baal wel dat ik toch achter liep op de wiskunde. Waardoor het moeilijker was om alles in één keer te begrijpen. 
 
 ## Conclusions
+
 
 ## Planning
 
