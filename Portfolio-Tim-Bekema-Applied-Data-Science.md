@@ -51,10 +51,13 @@ De beslisbomen die uit het Random Forest komen zijn niet allemaal hetzelfde. All
 https://builtin.com/data-science/random-forest-algorithm#how
 
 ## Configuring a model
-Het Random Forest ensemble heeft veel verschillende hyperparameters. Deze kunnen allemaal geoptimaliseerd worden. Om dit handmatig te doen duurt vrij lang. Gelukkig heeft SkLearn een ingebouwde methode om op de meest optimale hyperparameters te komen. Hiervoor heb ik gebruik gemaakt van RandomizedSearchCV uit sklearn.model_selection. Ik heb vervolgens alle hyperparameters opgeschreven . RandomizedSearchCV zoekt vervolgens naar de combinatie die de meest optimale resultaten teruggeeft([Python Code](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/BesteParametersRF.PNG)). Deze heb ik vervolgens toegepast op het daadwerkelijke model. ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/BesteParameters2.PNG?raw=true)
+Het Random Forest ensemble heeft veel verschillende hyperparameters. Deze kunnen allemaal geoptimaliseerd worden. Om dit handmatig te doen duurt vrij lang. Gelukkig heeft SkLearn een ingebouwde methode om op de meest optimale hyperparameters te komen. Hiervoor heb ik gebruik gemaakt van RandomizedSearchCV uit sklearn.model_selection. Ik heb vervolgens alle hyperparameters opgeschreven . RandomizedSearchCV zoekt vervolgens naar de combinatie die de meest optimale resultaten teruggeeft([Python Code](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/BesteParametersRF.PNG)). Deze heb ik vervolgens toegepast op het daadwerkelijke model. 
+
+
+![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/BesteParameters2.PNG?raw=true)
 
 ## Training the Model
-Het model is getraind met StratifiedKfold. Dit is een vorm van Cross-Validation. Dit zorgt ervoor dat er verschillende 'folds' bestaan. Elke 'fold' heeft ongeveer dezelfde hoeveelheid aantallen in de verschillende categorieën. De categorieën waar meer gegevens in zitten worden hierdoor gebalanceerd.
+Het model is getraind met [StratifiedKfold](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html). Dit is een vorm van Cross-Validation. Dit zorgt ervoor dat er verschillende 'folds' bestaan. Elke 'fold' heeft ongeveer dezelfde hoeveelheid aantallen in de verschillende categorieën. De categorieën waar meer gegevens in zitten worden hierdoor gebalanceerd.
 Op elke fold wordt het model getraind en gevalideerd. Om zeker te zijn dat er geen onbetrouwbare resultaten uitkomen. 
 
 ## Evaluating the model
