@@ -117,9 +117,6 @@ Zoals eerder genoemd is het belangrijk voor onze projectgroep om te weten hoe ee
 
 Er wordt in het rapport ook veel gesproken over het OR-ensemble. Dit is een model dat bestaat uit allemaal verschillende modellen. Als één van die modellen aangeeft dat een patient in een bepaalde groep hoort. Dan hoort die patiënt in de groep. Als voorbeeld: 10 modellen geven aan dat het geen patient is, één model geeft aan dat het wel een patient is. Het OR-ensemble geeft als uitslag dat het een patient is. 
 
-**f**
-
-
 
 # Data preprocessing
 
@@ -185,3 +182,13 @@ Zoals eerder gemeld had ik in de opstartfase een tikkeltje te rustig aangedaan. 
 ## Group objectives 
 Zoals al eerder genoemd had ik in de opstartfase een beetje opstart problemen. Hier hebben wij na verloop van tijd afspraken overgemaakt. We spraken af dat we elke dag een stand-up gingen houden. Daar vertelde ieder wat hij gedaan had. Na loop van tijd evolueerde het dat de projectgroep de gehele dag in de teams call zat. Zo konden we elkaar helpen waar nodig. Dit zorgt er ook direct voor dat er een sterke band wordt opgebouwd. 
 Ook hebben we vervolgens afgesproken om een retrospective te houden elke vrijdagmiddag. Dit zorgde ervoor dat iedereen zijn of haar opmerkingen kon delen in de groep. Dit gebeurde op een hele open manier waardoor er geen opgekropte irritaties waren in de groep. 
+
+**S** Feedback waaruit bleek dat ik mij toch meer moest inzetten op datacamp. Ik had te weinig aan datacamp gedaan in de eerste paar weken.
+
+**T** Harder werken aan datacamp. Inlopen op de rest zodat iedereen op het zelfde niveau zit. 
+
+**A** Een plan opstellen voor mijzelf om harder te werken aan Datacamp. 
+
+**R** Als resultaat dat ik weer op hetzelfde niveau als de groep zat. Uiteindelijk ben ik toch gestopt met DataCamp. Het was toch iets te makkelijk voor iemand die al kan programmeren. 
+
+**R** Gelijk volledig inzetten voor het project en ook dingen die ik liever niet doe toch gelijk gaan doen. Je schiet alleen maar jezelf in de voet als je sommige basisopdrachten achterwege laat
