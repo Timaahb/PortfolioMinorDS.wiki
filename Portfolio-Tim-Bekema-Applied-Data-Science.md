@@ -1,5 +1,6 @@
 # Inhoud
 
+- [DataCamp](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#datacamp)
 
 - [Research Project: OrthoEyes](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#research-project-orthoeyes)
 
