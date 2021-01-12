@@ -68,7 +68,9 @@ Met behulp van het Random Forest is ook duidelijk te maken welke features het zw
 
 ## Visualizing the outcome of a mode
 Om duidelijk te maken hoe zo een beslisboom uit het Random Forest eruit ziet heb ik een willekeurige boom genomen. De features die gebruikt worden en de stappen die het model maakt zijn makkelijk te volgen. Dit is ook uit te leggen aan mogelijke eindgebruikers. Daardoor is deze methode geen black box. Wat een van de voorwaarde is van de opdrachtgever. 
-**AFBEELDING BOOM**  
+
+
+![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/BOOM100.PNG?raw=true) 
 
 # Domain knowledge
 
