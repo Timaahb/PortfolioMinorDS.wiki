@@ -115,11 +115,14 @@ Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon ge
 # Communication
 
 ## Presentations 
-
+Week 3
+Week 8
+Week 18
 
 
 ## Writing paper
-
+het schrijven van het paper hebben we verdeeld onder de groep. Al hebben we alles samen gerievewed en herschreven weer nodig. 
+Ik heb het stukje 4.1 Logistic Regression en 2.4 Labels geschreven. Deze zijn verbeterd door Jasmijn, Emma en Donna tijdens de gezamelijke review van het paper. 
 
 
 # Reflection
