@@ -1,4 +1,6 @@
 # Inhoud
+- [Predictive Analysis](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#predictive-analysis)
+
 
 # DataCamp
 
