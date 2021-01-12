@@ -4,6 +4,8 @@
 
 # DataCamp
 
+Afbeelding datacamp courses afgerond
+
 # Research Project: OrthoEyes
 
 ## Task Definition
@@ -122,7 +124,17 @@ Week 18
 
 ## Writing paper
 het schrijven van het paper hebben we verdeeld onder de groep. Al hebben we alles samen gerievewed en herschreven weer nodig. 
-Ik heb het stukje 4.1 Logistic Regression en 2.4 Labels geschreven. Deze zijn verbeterd door Jasmijn, Emma en Donna tijdens de gezamelijke review van het paper. 
+Ik heb het stukje 4.1 Logistic Regression en 2.4 Labels geschreven. Deze zijn verbeterd door Jasmijn, Emma en Donna tijdens de gezamenlijke review van het paper. 
 
 
 # Reflection
+
+## Own contribution 
+Ik vind zelf dat ik voldoende heb gedaan aan het project. Wel vind ik dat sommige er meer tijd in hebben gestoken. Dat heeft puur te maken met de werkwijze die ik gewend bent tegenover de werkwijze van andere projectleden. Ik ben zelf gewend heel vrij te werken en aan de slag te gaan wanneer je aan de slag wilt gaan. Ik besef mij nu ook dat dat in een project van 6 maanden tijd niet de meest handige manier is om te werk te gaan. Na ontvangen feedback van de groep, wat op een hele goede manier ging, heb ik mijn houding ietwat weten aan te passen waardoor ik meer aanwezig was. Ik ben heel blij dat de projectgroep heel gezellig was en dat we al onze problemen met elkaar konden delen. 
+Daarnaast heb ik ook veel opgestoken van kennis van anderen. Beau en Danny kunnen heel goed programmeren. Sommige van hun oplossingen zou ik zelf nooit over na gedacht hebben. Als er wat ingewikkelds stond in de code wat ik in de eerste instantie niet begreep werd dat goed uitgelegd. Ik kan natuurlijk programmeren dus de uitleg kwam duidelijk op mij over.
+**S**Het onderzoeken of er modellen zijn die betere resultaten geven dan het OR-ensemble met alle nieuwe features.
+**T**Uitzoeken of Random Forest beter presteert dan het OR-ensemble. Het onderzoeken van de optimale hyperparameters van het Random Forest en kijken hoe het Random Forest zich gedraagt op de testdata 
+**A**Onderzoek naar random forest. Het vinden van een manier op de hyperparameters op een optimale manier te kunnen tunen. Alle bevindeningen bij elkaar gedaan en er een model van opgesteld met de optimale hyperparameters vool onze dataset. 
+**R**Het creeren van het model ging mij prima af. SKlearn heeft duidelijk documentatie en er staan genoeg voorbeelden op stackoverflow die mij verder hebben kunnen helpen. Het toevoegen van de data duurde wat langer. Vaak kwam dezelfde valueerror naar boven. Gelukkig heb ik dit na een tijdje weten op te lossen. 
+**R**Ik ben zeer tevreden met de resultaten van het Random Forest. Het model werkt bijzonder goed op de dataset. Iets wat de hele groep in eerste instantie niet had verwacht. Voor volgende keer lijkt het mij handig om deze modellen te maken en te testen met zijn alle. Veel van de verschillende ensemble methodes hadden dezelfde manier van data inladen en uitvoeren. Waardoor wij, zonder dat we het wisten, vaak dezelfde fout hadden in onze codes. Dit is een verbeterpunt voor volgende keer
+
