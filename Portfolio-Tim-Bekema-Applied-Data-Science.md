@@ -81,7 +81,14 @@ De eerste periode van het project bestond vooral uit literatuur onderzoek. Dit o
 
 **Plaats lijst**
 
-## Explanation of Terminology, jargon and definitions
+## Explanation of Terminology
+Zoals eerder genoemd is het belangrijk voor onze projectgroep om te weten hoe een schouder fungeert. Daardoor zijn verschillende afbeeldingen om dit duidelijk te maken. Bijvoorbeeld de term  'Scapula' en 'Supraspinatus' werden vaak genoemd door de fysiotherapie studenten en Juriaan. Dit zijn latijnse namen om bepaalde onderdelen van de schouder te benoemen. 
+
+Er wordt in het rapport ook veel gesproken over het OR-ensemble. Dit is een model dat bestaat uit allemaal verschillende modellen. Als één van die modellen aangeeft dat een patient in een bepaalde groep hoort. Dan hoort die patiënt in de groep. Als voorbeeld: 10 modellen geven aan dat het geen patient is, één model geeft aan dat het wel een patient is. Het OR-ensemble geeft als uitslag dat het een patient is. 
+
+**f**
+
+
 
 # Data preprocessing
 
