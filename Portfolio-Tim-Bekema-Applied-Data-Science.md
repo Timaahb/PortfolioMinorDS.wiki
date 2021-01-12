@@ -60,9 +60,9 @@ Op elke fold wordt het model getraind en gevalideerd. Om zeker te zijn dat er ge
 ## Evaluating the model
 Om het model goed te kunnen controleren wordt er getoetst op 'Precision', 'Recall', en 'Accuracy'. Waarbij 'Precision' belangrijk is voor het domeinprobleem. Met een precisie van 1.0 worden namelijk alleen personen die ook echt patiënt zijn geclassificeerd als patiënt. Deze evaluatie is gemaakt op de aparte test set. Deze is nog nooit gezien door het model. Deze resultaten worden vergeleken met de resultaten van andere projectgenoten. 
 
-**Afbeelding evaluatie 1234**
+![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Verschil1234.PNG?raw=true)
 
-**Afbeelding evaluatie 234**
+![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Verschil%20234.PNG?raw=true)
 
 Met behulp van het Random Forest is ook duidelijk te maken welke features het zwaarst meewegen. Dit hebben we kunnen gebruiken voor verder onderzoek naar de features. Het was opvallend om te zien dat de top 10 bijna identiek was aan die van de andere modellen. Oftewel, dat zijn de belangrijkste features. 
 
