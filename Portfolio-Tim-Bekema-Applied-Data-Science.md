@@ -109,7 +109,7 @@ Ik deed onderzoek naar de schouderhoogte. Ik vroeg me af of de schouderhoogte ve
 
 Ook was ik benieuwd naar het verschil in horizontale verplaatsing van de ellenboog bij de oefening "Retroflexion". Hiervoor heb ik de locatiedata gebruikt van de sensoren 5 en 8, de ellenbogen. Om te kijken of hier duidelijke verschillen tussenzaten met de categorieën zijn deze geplot. 
 
-**Afbeelding plot** 
+![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/RFhorizontaal.PNG?raw=true)
 
 Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon geven. Aangezien in het plot te zien is dat de datapunten veel te dicht bij elkaar liggen, waardoor er geen goed onderscheid gemaakt kan worden tussen de verschillende categorieën. 
 
