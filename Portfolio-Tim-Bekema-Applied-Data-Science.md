@@ -7,7 +7,7 @@
 # Research Project: OrthoEyes
 
 ## Task Definition
-Het project OrthoEyez loopt al een aantal jaar. Elk jaar wordt het onderzoek verbeterd en worden er nieuwe bevindingen gedaan. Dit jaar was het de beurt aan mij en de projectgroep. Om te beginnen hebben we een hoofdvraag en een aantal deelvragen opgesteld. Deze hebben wij beantwoord in het rapport.
+Het project OrthoEyes loopt al een aantal jaar. Elk jaar wordt het onderzoek verbeterd en worden er nieuwe bevindingen gedaan. Dit jaar was het de beurt aan mij en de projectgroep. Om te beginnen hebben we een hoofdvraag en een aantal deelvragen opgesteld. Deze hebben wij beantwoord in het rapport.
 
 De hoofdvraag dit jaar was: 
 Welke modellen kunnen toegevoegd worden aan het huidige OR-ensemble om het identificeren van patiënten te verbeteren, met de bestaande data van het Flock of Birds systeem? 
@@ -93,7 +93,7 @@ Er wordt in het rapport ook veel gesproken over het OR-ensemble. Dit is een mode
 # Data preprocessing
 
 ## Data exploration
-Nadat we de data ontvangen hadden zijn we natuurlijk de data gaan onderzoeken. In de OrthoEyez library stond al een script waardoor wij de bewedingen van de oefeningen kunnen zien. De data bestond uit locatie data met als tijdswaarde een frame. Met het script was het mogelijk de locatiedata per frame te visualiseren. Hierdoor kregen wij een duidelijk beeld wat voor oefeningen de onderzochte groepen deden. Als snel bleek hieruit dat er geen vast protocol afgesproken was tussen de verschillende groepen. Zo bleek dat een bepaalde groep veel meer oefeningen had gedaan dan de andere. De schaal was ook niet het zelfde bij elke oefening. Ook is de lengte van de personen van belang. Als niet elke persoon even lang is kunnen sommige features een verkeerde uitslag geven. Door deze bevinden is de data geschaald en getransformeerd zodat er een uniforme dataset is. 
+Nadat we de data ontvangen hadden zijn we natuurlijk de data gaan onderzoeken. In de OrthoEyes library stond al een script waardoor wij de bewedingen van de oefeningen kunnen zien. De data bestond uit locatie data met als tijdswaarde een frame. Met het script was het mogelijk de locatiedata per frame te visualiseren. Hierdoor kregen wij een duidelijk beeld wat voor oefeningen de onderzochte groepen deden. Als snel bleek hieruit dat er geen vast protocol afgesproken was tussen de verschillende groepen. Zo bleek dat een bepaalde groep veel meer oefeningen had gedaan dan de andere. De schaal was ook niet het zelfde bij elke oefening. Ook is de lengte van de personen van belang. Als niet elke persoon even lang is kunnen sommige features een verkeerde uitslag geven. Door deze bevinden is de data geschaald en getransformeerd zodat er een uniforme dataset is. 
 
 Ook was beschikking tot Euler hoeken. Dit was data over de draaiing van de sensoren. Uiteindelijk hebben wij ervoor gekozen om die data niet toe te passen in het model. Er zate namelijk kleine foutjes in de berekening. Ook was voor sommige projectleden, waaronder ikzelf, het moeilijk om het principe van **Euler**hoeken te begrijpen. 
 
@@ -103,13 +103,20 @@ De data is verdeeld in een X, Y en Z as. Dit is ook duidelijk te zien in de visu
 De patiënten hebben een aantal oefeningen gedaan; Abduction (AB), Anteflexion (AF), Retroflexion (RF) en Exo-Endo-rotation Low (EL). Wij hebben goed kunnen kijken wat al deze oefeningen doen. Zelfs hebben we zo ook na gedaan. Zo moeilijk zijn ze niet :). 
 
 ## Data visualization
+Ik deed onderzoek naar de schouderhoogte. Ik vroeg me af of de schouderhoogte verschil uitmaakte bij een blessure. Ik zelf heb ooit een ontsteking in mijn schouder gehad. Daardoor stak mijn schouder iets uit. Hiervoor heb ik alleen de datapunten van de sensoren 4 en 7 gebruikt. Dit zijn namelijk de sensoren die op de schouder zitten. 
 
+Ook was ik benieuwd naar het verschil in horizontale verplaatsing van de ellenboog bij de oefening "Retroflexion". Hiervoor heb ik de locatiedata gebruikt van de sensoren 5 en 8, de ellenbogen. Om te kijken of hier duidelijke verschillen tussenzaten met de categorieën zijn deze geplot. 
 
+**Afbeelding plot** 
+
+Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon geven. Aangezien in het plot te zien is dat de datapunten veel te dicht bij elkaar liggen, waardoor er geen goed onderscheid gemaakt kan worden tussen de verschillende categorieën. 
 
 
 # Communication
 
 ## Presentations 
+
+
 
 ## Writing paper
 
