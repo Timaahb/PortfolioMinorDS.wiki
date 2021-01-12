@@ -4,7 +4,7 @@
 
 # DataCamp
 
-Afbeelding datacamp courses afgerond
+![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Datacamp.PNG?raw=true)
 
 # Research Project: OrthoEyes
 
