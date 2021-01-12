@@ -2,10 +2,17 @@
 
 # DataCamp
 
-# Project OrthoEyes
+# Research Project: OrthoEyes
+
+## Task Definition
+
+## Evalution
+
+## Conclusions
+
+## Planning
 
 # Predictive analysis
-
 
 ## Selecting a Model
 Uit het paper van Tony en Jeroen was een van de opmerkingen dat er te weinig was gekeken naar andere mogelijke State-of-the-Art ensemble methodes. Daaruit heeft de projectgroep gekozen om deze ensembles zelf te implementeren om dit vervolgens te vergelijken met het huidige OR-Ensemble. Ik nam de taak van het Random Forest op mij. Dit is een van de methodes die beschreven stond in de oude paper.
@@ -38,8 +45,33 @@ Om duidelijk te maken hoe zo een beslisboom uit het Random Forest eruit ziet heb
 
 # Domain knowledge
 
+## Introduction of the subject field
+
+## Literature research
+
+## Explanation of Terminology, jargon and definitions
+
 # Data preprocessing
 
+## Data exploration
+
+## Data cleansing
+
+## Data preparation
+
+## Data explanation
+
+## Data visualization (exploratory)
+
+
+
+
 # Communication
+
+## Presentations 
+
+## Writing paper
+
+
 
 # Reflection
