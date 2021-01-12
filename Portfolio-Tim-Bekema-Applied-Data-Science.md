@@ -123,7 +123,9 @@ Er wordt in het rapport ook veel gesproken over het OR-ensemble. Dit is een mode
 ## Data exploration
 Nadat we de data ontvangen hadden zijn we natuurlijk de data gaan onderzoeken. In de OrthoEyes library stond al een script waardoor wij de bewedingen van de oefeningen kunnen zien. De data bestond uit locatie data met als tijdswaarde een frame. Met het script was het mogelijk de locatiedata per frame te visualiseren. Hierdoor kregen wij een duidelijk beeld wat voor oefeningen de onderzochte groepen deden. Als snel bleek hieruit dat er geen vast protocol afgesproken was tussen de verschillende groepen. Zo bleek dat een bepaalde groep veel meer oefeningen had gedaan dan de andere. De schaal was ook niet het zelfde bij elke oefening. Ook is de lengte van de personen van belang. Als niet elke persoon even lang is kunnen sommige features een verkeerde uitslag geven. Door deze bevinden is de data geschaald en getransformeerd zodat er een uniforme dataset is. 
 
-Ook was beschikking tot Euler hoeken. Dit was data over de draaiing van de sensoren. Uiteindelijk hebben wij ervoor gekozen om die data niet toe te passen in het model. Er zate namelijk kleine foutjes in de berekening. Ook was voor sommige projectleden, waaronder ikzelf, het moeilijk om het principe van **Euler**hoeken te begrijpen. 
+Ook was beschikking tot Euler hoeken. Dit was data over de draaiing van de sensoren. Uiteindelijk hebben wij ervoor gekozen om die data niet toe te passen in het model. Er zate namelijk kleine foutjes in de berekening. Ook was voor sommige projectleden, waaronder ikzelf, het moeilijk om het principe van Euler hoeken te begrijpen. 
+
+Daarnaast bestond er ook een methode die de outliers weghaalde. Dit zorgde voor drastische verbetering van het OR-ensemble. Omdat wij hier mee over wilden weten heb ik samen met Jasmijn hier meer onderzoek naar gedaan. We zijn erachter gekomen hoe de formule werkt en wat het precies doet. Hier heeft Beau vervolgens een hele mooie visualisatie van gemaakt. 
 
 ## Data explanation
 De data die wij gebruiken voor het OR-Ensemble is de locatie data. Dit komt uit een txt. bestand. 
