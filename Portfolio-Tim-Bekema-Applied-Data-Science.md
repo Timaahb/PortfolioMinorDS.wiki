@@ -192,6 +192,20 @@ Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon ge
 het schrijven van het paper hebben we verdeeld onder de groep. Al hebben we alles samen gerievewed en herschreven weer nodig. 
 Ik heb het stukje 4.1 Logistic Regression en 2.2 Labels geschreven. Deze zijn verbeterd door Jasmijn, Emma en Donna tijdens de gezamenlijke review van het paper. 
 
+2.2 Labels 
+
+The dataset consists of four categories in which participants from Category 1 (n=30) have no injury. The participants in Category 2 (n=39), Category 3 (n=37), and Category 4 (n=28) have increasing severities of shoulder injuries. Patients from Category 3 and Category 4 are diagnosed with a rotator cuff tear. Since there are no labels for the specifications of the individual injuries, it is unknown whether the right or left shoulder has been injured. In addition to this, there are no labels that indicate what kind of rotator cuff injury the participant has.  
+
+4.1 One-Sided logistic regression 
+
+The trained models for each feature assign identifiable patients to their designated categories. Leave-One-Out cross-validation is applied to optimize the use of the small data set. The model searches for participants who are identifiable. Only certain values that are distinctly lower or higher, which depends on the polarity of the feature, will be selected as those patients are easily identifiable. 
+To achieve a perfect precision score, the model introduces a hyperparameter f. This parameter creates a threshold applied for all the different features. The hyperparameter f is used to change the value of the threshold. The following formula is used to determine the threshold.  
+
+{t=x0−−f⋅x0,low  for x1mean<x0meant=x0−+f⋅x0,high  for x1mean≥x0mean  
+
+The green dots represent the patients in Category 2, 3 and 4. The control group, Category 1, is represented by red dots (y=0). Figure 4 shows that some values of the patient (y=1) group are in range of the values of the control group. This results in patients being incorrectly identified to a category. If the value of f is increased, the threshold boundary moves as seen in [figure 5].  
+
+Depending on the value of f, certain participants labelled as y=1 are excluded from the training data. This means the training data only consists of two distinct groups of participants. 
 
 # Reflection
 
