@@ -185,7 +185,7 @@ Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon ge
 - Update werkzaamheden en plannen voor de week daarvoor
 
 [Week 8](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Ortho%20eyes%20Monthly%20pres%20W8.pptx)
-- Underzoek naar features en onderzoek Euler hoeken
+- Onderzoek naar features en onderzoek Euler hoeken
 
 [Week 18](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Week%20na%20vakantie%20presentation%20(4-1).pptx)
 - Update van het werk voor en in de vakantie. Plannen voor afronding laten zien.
