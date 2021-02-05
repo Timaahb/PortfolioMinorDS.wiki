@@ -97,7 +97,9 @@ Het Random Forest ensemble heeft veel verschillende hyperparameters. Deze kunnen
 Het model is getraind met [StratifiedKfold](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html). Dit is een vorm van Cross-Validation. Dit zorgt ervoor dat er verschillende 'folds' bestaan. Elke 'fold' heeft ongeveer dezelfde hoeveelheid aantallen in de verschillende categorieën. De categorieën waar meer gegevens in zitten worden hierdoor gebalanceerd.
 Op elke fold wordt het model getraind en gevalideerd. Om zeker te zijn dat er geen onbetrouwbare resultaten uitkomen. 
 
-Om te kijken of het algoritme overfit heb ik gebruik gemaakt van verschillende confusionmatrixen. Deze matrixen laten zien hoe het model heeft gepresteerd. Het laat het verschil zien tussen de True Positives, False Positives, True Negatives en False Negatives. Dit is gebaseerd op de validatie data. Dit staat verder beschreven in het eerder gelinkte [Notebook](https://datascience.hhs.nl:8888/user/14062615/notebooks/ortho20/Tim/Random%20Forest%20test.ipynb)
+Om te kijken of het algoritme overfit heb ik gebruik gemaakt van verschillende confusionmatrices. Deze matrixen laten zien hoe het model heeft gepresteerd. Het laat het verschil zien tussen de True Positives, False Positives, True Negatives en False Negatives. Dit is gebaseerd op de validatie data. Dit staat verder beschreven in het eerder gelinkte [Notebook](https://datascience.hhs.nl:8888/user/14062615/notebooks/ortho20/Tim/Random%20Forest%20test.ipynb)
+
+![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Confusion%20Matrix.PNG)
 
 
 ## Evaluating the model
