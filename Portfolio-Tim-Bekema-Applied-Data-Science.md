@@ -59,6 +59,7 @@ Uit het paper van Tony en Jeroen was een van de opmerkingen dat er te weinig was
 Het Random Forest model is een classifier die gebruikt maakt van verschillende beslisbomen. Deze beslisbomen zijn opgebouwd uit verschillende features. Het algoritme moet het verschil zien tussen de controle groep en de patiënten groep. Random Forest kan op een verklaarbare manier laten zien hoe het aan haar voorspelling komt. 
 
 De beslisbomen die uit het Random Forest komen zijn niet allemaal hetzelfde. Alle uitslagen van het Random Forest worden omgezet naar één definitieve uitslag. Dit maakt het model betrouwbaarder dan een enkele beslisboom. 
+Met de huidige probleemsituatie zou het Random Forest algoritme een goede oplossing kunnen zijn. 
 
 https://builtin.com/data-science/random-forest-algorithm#how
 
@@ -67,23 +68,30 @@ Het Random Forest ensemble heeft veel verschillende hyperparameters. Deze kunnen
 
 [Verwijzing naar code in Notebook](https://datascience.hhs.nl:8888/user/14062615/notebooks/ortho20/Tim/Random%20Forest%20test.ipynb)
 
-
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/BesteParameters2.PNG?raw=true)
 
 ## Training the Model
 Het model is getraind met [StratifiedKfold](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html). Dit is een vorm van Cross-Validation. Dit zorgt ervoor dat er verschillende 'folds' bestaan. Elke 'fold' heeft ongeveer dezelfde hoeveelheid aantallen in de verschillende categorieën. De categorieën waar meer gegevens in zitten worden hierdoor gebalanceerd.
 Op elke fold wordt het model getraind en gevalideerd. Om zeker te zijn dat er geen onbetrouwbare resultaten uitkomen. 
 
+Om te kijken of het algoritme overfit heb ik gebruik gemaakt van verschillende confusionmatrixen. Deze matrixen laten zien hoe het model heeft gepresteerd. Het laat het verschil zien tussen de True Positives, False Positives, True Negatives en False Negatives. Dit is gebaseerd op de validatie data. Dit staat verder beschreven in het eerder gelinkte [Notebook](https://datascience.hhs.nl:8888/user/14062615/notebooks/ortho20/Tim/Random%20Forest%20test.ipynb)
+
+
 ## Evaluating the model
-Om het model goed te kunnen controleren wordt er getoetst op 'Precision', 'Recall', en 'Accuracy'. Waarbij 'Precision' belangrijk is voor het domeinprobleem. Met een precisie van 1.0 worden namelijk alleen personen die ook echt patiënt zijn geclassificeerd als patiënt. Deze evaluatie is gemaakt op de aparte test set. Deze is nog nooit gezien door het model. Deze resultaten worden vergeleken met de resultaten van andere projectgenoten. 
+Om het model goed te kunnen controleren wordt er getoetst op 'Precision', 'Recall', en 'Accuracy'. Waarbij 'Precision' belangrijk is voor het domeinprobleem. Met een precisie van 1.0 worden namelijk alleen personen die ook echt patiënt zijn geclassificeerd als patiënt. 
+De 'Recall' wijst vervolgens naar alle patiënten, dus ook de patiënten die het algoritme heeft gezien als geen patiënt. Dit laat dus zijn dat er toch een aantal patiënten zijn die niet als patiënt geïdentificeerd worden. Of in andere woorden; false negatives.
+'Accuracy' daarentegen kijkt naar alles. Het totaal aantal goed en fout. Dit was bij ons niet zo een belangrijke meetwaarde aangezien wij als doel hadden zoveel mogelijk échte patiënten uit het model te halen. Vandaar dat de precisie voor ons het belangrijkst was.  
 
+Deze evaluatie is gemaakt op de aparte test set. Deze resultaten worden vergeleken met de resultaten van andere projectgenoten. 
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Verschil1234.PNG?raw=true)
-
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Verschil%20234.PNG?raw=true)
+
+De test set bestond uit 25 patiënten die willekeurig gekozen zijn. Dit is handmatig gedaan. Deze patiënten zijn uit de train en validatie set gehaald. Deze is nog nooit gezien door het model.
+
 
 Met behulp van het Random Forest is ook duidelijk te maken welke features het zwaarst meewegen. Dit hebben we kunnen gebruiken voor verder onderzoek naar de features. Het was opvallend om te zien dat de top 10 bijna identiek was aan die van de andere modellen. Oftewel, dat zijn de belangrijkste features. 
 
-## Visualizing the outcome of a mode
+## Visualizing the outcome of a model
 Om duidelijk te maken hoe zo een beslisboom uit het Random Forest eruit ziet heb ik een willekeurige boom genomen. De features die gebruikt worden en de stappen die het model maakt zijn makkelijk te volgen. Dit is ook uit te leggen aan mogelijke eindgebruikers. Daardoor is deze methode geen black box. Wat een van de voorwaarde is van de opdrachtgever. 
 
 
@@ -127,7 +135,9 @@ Nadat we de data ontvangen hadden zijn we natuurlijk de data gaan onderzoeken. I
 
 Ook was beschikking tot Euler hoeken. Dit was data over de draaiing van de sensoren. Uiteindelijk hebben wij ervoor gekozen om die data niet toe te passen in het model. Er zate namelijk kleine foutjes in de berekening. Ook was voor sommige projectleden, waaronder ikzelf, het moeilijk om het principe van Euler hoeken te begrijpen. 
 
-Daarnaast bestond er ook een methode die de outliers weghaalde. Dit zorgde voor drastische verbetering van het OR-ensemble. Omdat wij hier mee over wilden weten heb ik samen met Jasmijn hier meer onderzoek naar gedaan. We zijn erachter gekomen hoe de formule werkt en wat het precies doet. Hier heeft Beau vervolgens een hele mooie visualisatie van gemaakt. 
+Daarnaast bestond er ook een methode die de outliers weghaalde. Dit zorgde voor drastische verbetering van het OR-ensemble. Omdat wij hier mee over wilden weten heb ik samen met Jasmijn hier meer onderzoek naar gedaan. We zijn erachter gekomen hoe de formule werkt en wat het precies doet. Een aparte afspraak met Jeroen zorgde er vervolens voor dat Jasmijn en ik deze factor duidelijk beschreven. Beau heeft hier een hele mooie visualisatie van gemaakt.
+
+
 
 ## Data explanation
 De data die wij gebruiken voor het OR-Ensemble is de locatie data. Dit komt uit een txt. bestand. 
@@ -135,13 +145,13 @@ De data is verdeeld in een X, Y en Z as. Dit is ook duidelijk te zien in de visu
 De patiënten hebben een aantal oefeningen gedaan; Abduction (AB), Anteflexion (AF), Retroflexion (RF) en Exo-Endo-rotation Low (EL). Wij hebben goed kunnen kijken wat al deze oefeningen doen. Zelfs hebben we zo ook na gedaan. Zo moeilijk zijn ze niet :). 
 
 ## Data visualization
-Ik deed onderzoek naar de schouderhoogte. Ik vroeg me af of de schouderhoogte verschil uitmaakte bij een blessure. Ik zelf heb ooit een ontsteking in mijn schouder gehad. Daardoor stak mijn schouder iets uit. Hiervoor heb ik alleen de datapunten van de sensoren 4 en 7 gebruikt. Dit zijn namelijk de sensoren die op de schouder zitten. 
+De eerste paar maanden was ik vooral geïnteresseerd in de hoogte van de schouder. Aangezien ik zelf een keer een schouderblessure heb gehad wist ik dat de aangedane schouder dan hoger zit. Om hier een verschil tussen te vinden heb ik [Notebook_schouder_hangen](https://datascience.hhs.nl:8888/user/14062615/notebooks/ortho20/Tim/Schouder%20hangen.ipynb) gemaakt om het verschil goed te laten zien. Ik heb gebruik gemaakt van de sensoren 4 en 7. Dit zijn de sensoren op de schouder. Hiervoor moest de data een beetje gewijzigd worden zodat alleen de juisten sensoren er in verwerkt zitten. Dit staat ook in het notebook. 
 
-Ook was ik benieuwd naar het verschil in horizontale verplaatsing van de ellenboog bij de oefening "Retroflexion". Hiervoor heb ik de locatiedata gebruikt van de sensoren 5 en 8, de ellenbogen. Om te kijken of hier duidelijke verschillen tussenzaten met de categorieën zijn deze geplot. 
+Ook heb ik dit voor de oefening RF gedaan. maar dan gericht op de horizontale beweging van de ellenboog, met als rede dat patiënten minder ver naar achteren zouden kunnen bewegen als zij last van een schouder hebben. Hier kwamen helaas slechte resultaten uit en is niet verder meegenomen. 
 
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/RFhorizontaal.PNG?raw=true)
 
-Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon geven. Aangezien in het plot te zien is dat de datapunten veel te dicht bij elkaar liggen, waardoor er geen goed onderscheid gemaakt kan worden tussen de verschillende categorieën. 
+Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon geven. Aangezien in het plot te zien is dat de datapunten veel te dicht bij elkaar liggen, waardoor er geen goed onderscheid gemaakt kan worden tussen de verschillende categorieën. In dit [NotebookRF](https://datascience.hhs.nl:8888/user/14062615/notebooks/ortho20/Tim/RF%20features.ipynb) staat de volledige code beschreven. 
 
 
 # Communication
@@ -157,7 +167,7 @@ Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon ge
 
 ## Writing paper
 het schrijven van het paper hebben we verdeeld onder de groep. Al hebben we alles samen gerievewed en herschreven weer nodig. 
-Ik heb het stukje 4.1 Logistic Regression en 2.4 Labels geschreven. Deze zijn verbeterd door Jasmijn, Emma en Donna tijdens de gezamenlijke review van het paper. 
+Ik heb het stukje 4.1 Logistic Regression en 2.2 Labels geschreven. Deze zijn verbeterd door Jasmijn, Emma en Donna tijdens de gezamenlijke review van het paper. 
 
 
 # Reflection
