@@ -239,12 +239,12 @@ Zoals eerder gemeld had ik in de opstartfase een tikkeltje te rustig aangedaan. 
 Zoals al eerder genoemd had ik in de opstartfase een beetje opstart problemen. Hier hebben wij na verloop van tijd afspraken overgemaakt. We spraken af dat we elke dag een stand-up gingen houden. Daar vertelde ieder wat hij gedaan had. Na loop van tijd evolueerde het dat de projectgroep de gehele dag in de teams call zat. Zo konden we elkaar helpen waar nodig. Dit zorgt er ook direct voor dat er een sterke band wordt opgebouwd. 
 Ook hebben we vervolgens afgesproken om een retrospective te houden elke vrijdagmiddag. Dit zorgde ervoor dat iedereen zijn of haar opmerkingen kon delen in de groep. Dit gebeurde op een hele open manier waardoor er geen opgekropte irritaties waren in de groep. 
 
-**S** Feedback waaruit bleek dat ik mij toch meer moest inzetten op datacamp. Ik had te weinig aan datacamp gedaan in de eerste paar weken.
+**S** Uitzoeken van hoe de hyperparameter f in elkaar steekt samen met Jasmijn. 
 
-**T** Harder werken aan datacamp. Inlopen op de rest zodat iedereen op het zelfde niveau zit. 
+**T** Code van Jeroen en Tony uitpluizen om achter de juist definitie te komen. 
 
-**A** Een plan opstellen voor mijzelf om harder te werken aan Datacamp. 
+**A** Dit lukte niet op het eerste ogenblik. Vervoglens contact met Jeroen op genomen zodat wij duidelijke uitleg over de hyperparameter f konden krijgen. 
 
-**R** Als resultaat dat ik weer op hetzelfde niveau als de groep zat. Uiteindelijk ben ik toch gestopt met DataCamp. Het was toch iets te makkelijk voor iemand die al kan programmeren. 
+**R** Dit resulteerde dat Jasmijn en ik allebei de factor begrepen en konden uitleggen aan de rest van de groep. Hierop zijn visualisaties gemaakt en keuzen om de hyperparameter te tunen. 
 
-**R** Gelijk volledig inzetten voor het project en ook dingen die ik liever niet doe toch gelijk gaan doen. Je schiet alleen maar jezelf in de voet als je sommige basisopdrachten achterwege laat
+**R** Ik kon fijn samenwerken met Jasmijn dus daar zou ik niks aan veranderen. Wel zouden we direct contact op hadden moeten zoeken. Dat had ons een middag zoeken bespaart! 
