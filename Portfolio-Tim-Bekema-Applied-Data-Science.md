@@ -1,19 +1,42 @@
 # Inhoud
 
-- [DataCamp](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#datacamp)
+##  [DataCamp](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#datacamp)
 
-- [Research Project: OrthoEyes](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#research-project-orthoeyes)
 
-- [Predictive Analysis](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#predictive-analysis)
+## [Research Project: OrthoEyes](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#research-project-orthoeyes)
+ - [Task Definition](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#task-definition)
+ - [Evaluation](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#evalution)
+ - [Conclusions](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#conclusions)
 
-- [Domain knowledge](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#domain-knowledge)
 
-- [Data preprocessing](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#data-preprocessing)
+## [Predictive Analysis](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#predictive-analysis)
+ - [Selecting a model](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#selecting-a-model)
+ - [Configuring a model](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#configuring-a-model)
+ - [Training the model](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#training-the-model)
+ - [Evaluating the model](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#evaluating-the-model)
+ - [Visualizing the outcome of a model](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#visualizing-the-outcome-of-a-model)
 
-- [Communication](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#communication)
 
-- [Reflection](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#reflection)
+## [Domain knowledge](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#domain-knowledge)
+ - [Introduction of the subject field](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#introduction-of-the-subject-field)
+ - [Literature research](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#literature-research)
+ - [Explanation of Terminology](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#explanation-of-terminology)
 
+## [Data preprocessing](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#data-preprocessing)
+ - [Data exploration](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#data-exploration)
+ - [Data explanation](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#data-explanation)
+ - [Data visualization](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#data-visualization)
+
+
+## [Communication](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#communication)
+ - [Presentations](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#presentations)
+ - [Writing paper](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#writing-paper) 
+
+
+## - [Reflection](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#reflection)
+ - [Own contribution](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#own-contribution)
+ - [Learning objectives](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#learning-objectives)
+ - [Group objectives](https://github.com/Timaahb/PortfolioMinorDS/wiki/Portfolio-Tim-Bekema-Applied-Data-Science#group-objectives)
 
 
 # DataCamp
@@ -94,8 +117,11 @@ Met behulp van het Random Forest is ook duidelijk te maken welke features het zw
 ## Visualizing the outcome of a model
 Om duidelijk te maken hoe zo een beslisboom uit het Random Forest eruit ziet heb ik een willekeurige boom genomen. De features die gebruikt worden en de stappen die het model maakt zijn makkelijk te volgen. Dit is ook uit te leggen aan mogelijke eindgebruikers. Daardoor is deze methode geen black box. Wat een van de voorwaarde is van de opdrachtgever. 
 
-
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/BOOM100.PNG?raw=true) 
+De bovenstaande afbeelding laat één van de decisiontrees zien. De decision tree laat zien welke keuzes er worden gemaakt om op een bepaalde classificatie uit te komen. Bovenstaand in de tabelen zien we de naam van de factor staan plus een eis erachter. Als er niet aan deze eis voldaan wort verwijst de decisiontree naar de False kant. Dit gaat zo door tot er een definitief antwoord gekozen kan worden. 
+Het valt ook op dat bij sommige beslissing allebei de 'leaves' dezelfde uitslag hebben. Dit komt omdat de data niet helemaal in balans zijn. Er telt één categorie voor class y=0. De overige drie categorieën zitten in class y=1. Dit zorgt ervoor dat bij sommige decisions nog steeds aan allebei de kanten class y=1 het merendeel heeft. 
+
+De 'Value' laat zien hoeveel er naar welke splitsing gaat. In de root node zien wij staand value [22,78] van de in totaal 100 'samples'. Hiervan zijn 22 cat=0 en 78 cat = 1
 
 # Domain knowledge
 
@@ -108,19 +134,22 @@ Omdat het doel van het model is om het ooit toe te kunnen passen in wachtkamers 
 ## Literature research
 De eerste periode van het project bestond vooral uit literatuur onderzoek. Dit om het probleemdomein te verkennen. Zoals eerder genoemd het geen van ons alle verstand van het medische aspect. Onderstaand een literatuurlijst die ik gelezen heb. 
 
-**Plaats lijst**
-
 [Outlier Detection in Logistic Regression: A Quest for Reliable Knowledge from Predictive Modeling and Classification](https://pdfs.semanticscholar.org/6712/7a1c5131218518225822067da0370bfc578f.pdf)
+- Uitleg van outliers en wat voor effect deze kunnen hebben op het model. Dit artikel is gebruikt voor onderzoek naar hoe de hyperparameter f verbeterd of gewijzigd zou kunnen worden. 
 
 [Introduction To Random Forest Classifier And Step By Step Sklearn Implementation](https://programmerbackpack.com/introduction-to-random-forests-classifier-and-step-by-step-sklearn-implementation/)
+-Stap voor stap uitleg van een basis Random Forest model. 
 
 De 3 voorgaande papers, inclusief de papar van Tony en Jeroen 
 
 [One-Sided Clissification for Interpretable Predictions](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/ortho.pdf)
+- De paper van Tony en Jeroen. Deze was de basis voor ons project. Hieruit hebben we een plan gemaakt en kijken wat er verbeterd zou kunnen worden. De comments op dit paper hebben wij vervolgens meegenomen in het project. 
 
 [Kinematic analysis of shoulder motion for diagnostic purposes ](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/paper_ortho_eyes2018-2019.pdf)
 
 [Kinematic analysis of shoulder motion for diagnostic purposes 2](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Ortho_Eyes_Paper.pdf)
+
+
 
 ## Explanation of Terminology
 Zoals eerder genoemd is het belangrijk voor onze projectgroep om te weten hoe een schouder fungeert. Daardoor zijn verschillende afbeeldingen om dit duidelijk te maken. Bijvoorbeeld de term  'Scapula' en 'Supraspinatus' werden vaak genoemd door de fysiotherapie studenten en Juriaan. Dit zijn latijnse namen om bepaalde onderdelen van de schouder te benoemen. 
@@ -136,13 +165,6 @@ Nadat we de data ontvangen hadden zijn we natuurlijk de data gaan onderzoeken. I
 Ook was beschikking tot Euler hoeken. Dit was data over de draaiing van de sensoren. Uiteindelijk hebben wij ervoor gekozen om die data niet toe te passen in het model. Er zate namelijk kleine foutjes in de berekening. Ook was voor sommige projectleden, waaronder ikzelf, het moeilijk om het principe van Euler hoeken te begrijpen. 
 
 Daarnaast bestond er ook een methode die de outliers weghaalde. Dit zorgde voor drastische verbetering van het OR-ensemble. Omdat wij hier mee over wilden weten heb ik samen met Jasmijn hier meer onderzoek naar gedaan. We zijn erachter gekomen hoe de formule werkt en wat het precies doet. Een aparte afspraak met Jeroen zorgde er vervolens voor dat Jasmijn en ik deze factor duidelijk beschreven. Beau heeft hier een hele mooie visualisatie van gemaakt.
-
-
-
-## Data explanation
-De data die wij gebruiken voor het OR-Ensemble is de locatie data. Dit komt uit een txt. bestand. 
-De data is verdeeld in een X, Y en Z as. Dit is ook duidelijk te zien in de visualisatie. 
-De patiënten hebben een aantal oefeningen gedaan; Abduction (AB), Anteflexion (AF), Retroflexion (RF) en Exo-Endo-rotation Low (EL). Wij hebben goed kunnen kijken wat al deze oefeningen doen. Zelfs hebben we zo ook na gedaan. Zo moeilijk zijn ze niet :). 
 
 ## Data visualization
 De eerste paar maanden was ik vooral geïnteresseerd in de hoogte van de schouder. Aangezien ik zelf een keer een schouderblessure heb gehad wist ik dat de aangedane schouder dan hoger zit. Om hier een verschil tussen te vinden heb ik [Notebook_schouder_hangen](https://datascience.hhs.nl:8888/user/14062615/notebooks/ortho20/Tim/Schouder%20hangen.ipynb) gemaakt om het verschil goed te laten zien. Ik heb gebruik gemaakt van de sensoren 4 en 7. Dit zijn de sensoren op de schouder. Hiervoor moest de data een beetje gewijzigd worden zodat alleen de juisten sensoren er in verwerkt zitten. Dit staat ook in het notebook. 
