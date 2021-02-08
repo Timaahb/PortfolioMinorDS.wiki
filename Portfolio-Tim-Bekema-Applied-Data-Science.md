@@ -147,6 +147,8 @@ De eerste periode van het project bestond vooral uit literatuur onderzoek. Dit o
 [A Random Forest based predictor for medical data classification using feature ranking](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/FeatureRankingbasedRFformedicaldataclassification.pdf)
 - Een random forest model dat kan gebruikt worden om verschillende ziektes te diagnosticeren. Hiervoor gebruiken de onderzoekers feature importance. Kijkend naar de belangrijkste features in de in het model stoppen. Hieruit bleek dat feature importance en feature ranking betere resultaten teruggaf voor de medische wereld. Daardoor konden de onderzoekers het model op een meer verklaarbare manier uitleggen aan de medische wereld.
 
+[Predicting disease risks from highly imbalanced data using random forest](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Predicting%20disease%20risks%20from%20highly%20imbalanced%20data%20using%20random%20forest.pdf)
+- Random Forest dat wordt gebruikt om het individuele risico op ziektes op basis van het medisch verleden van een patiënt. In dit geval is de data set net gebalanceerd. Dat slaat ook op onze dataset. Aangezien de controlegroep kleiner is dan de patiëntengroep. Interessant om te lezen dat de onderzoekers het hebben opgelost met Random Sub Sampling Ook maakt dit onderzoek de vergelijking tussen het SVM en Bagging. Twee van de modellen die ook zijn toegepast in ons onderzoek. 
 
 De 3 voorgaande papers, inclusief de papar van Tony en Jeroen 
 
