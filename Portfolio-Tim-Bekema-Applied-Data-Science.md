@@ -195,13 +195,14 @@ Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon ge
 
 ## Writing paper
 het schrijven van het paper hebben we verdeeld onder de groep. Al hebben we alles samen gerievewed en herschreven weer nodig. 
-Ik heb het stukje 4.1 Logistic Regression en 2.2 Labels geschreven. Deze zijn verbeterd door Jasmijn, Emma en Donna tijdens de gezamenlijke review van het paper. 
+Ik heb het stukje 4.1 Logistic Regression en 2.2 Labels geschreven. Deze zijn grammaticaal verbeterd door Jasmijn, Emma en Donna tijdens de gezamenlijke review van het paper. 
 
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/2.2Labels.PNG)
 
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/4.1Paper.PNG)
 
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/5.3.1Paper.PNG)
+
 # Reflection
 
 ## Own contribution 
