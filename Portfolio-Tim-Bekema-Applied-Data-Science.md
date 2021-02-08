@@ -136,8 +136,13 @@ Omdat het doel van het model is om het ooit toe te kunnen passen in wachtkamers 
 ## Literature research
 De eerste periode van het project bestond vooral uit literatuur onderzoek. Dit om het probleemdomein te verkennen. Zoals eerder genoemd het geen van ons alle verstand van het medische aspect. Onderstaand een literatuurlijst die ik gelezen heb. 
 
-[Outlier Detection in Logistic Regression: A Quest for Reliable Knowledge from Predictive Modeling and Classification](https://pdfs.semanticscholar.org/6712/7a1c5131218518225822067da0370bfc578f.pdf)
-- Uitleg van outliers en wat voor effect deze kunnen hebben op het model. Dit artikel is gebruikt voor onderzoek naar hoe de hyperparameter f verbeterd of gewijzigd zou kunnen worden. 
+[Comparative Analysis of Outlier Detection Techniques](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/PaperOutlierTechnieken.pdf)
+- Uitleg van outliers en wat voor effect deze kunnen hebben op het model. Dit artikel is gebruikt voor onderzoek naar hoe de hyperparameter f verbeterd of gewijzigd zou kunnen worden. In het artikel worden verschillende methodes om outliers te identificeren aan het licht gebracht. Ook de wiskunde waarop het gebaseerd is wordt getoond. 
+
+[Schouderprobleem detectie met behulp van de Kinect](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Schouderprobleem%20detectie%20met%20behulp%20van%20de%20Kinect.pdf)
+- Onderzoek waar Kinect camera's worden gebruikt om schouder problemen te detecteren. Dit is voor ons onderzoek relevant. Vooral voor toekomstige onderzoek. Het geeft een beter beeld van wat het uiteindelijke doel zou kunnen zijn. 
+
+
 
 [Introduction To Random Forest Classifier And Step By Step Sklearn Implementation](https://programmerbackpack.com/introduction-to-random-forests-classifier-and-step-by-step-sklearn-implementation/)
 -Stap voor stap uitleg van een basis Random Forest model. 
