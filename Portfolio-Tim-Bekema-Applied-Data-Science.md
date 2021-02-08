@@ -142,10 +142,9 @@ De eerste periode van het project bestond vooral uit literatuur onderzoek. Dit o
 [Schouderprobleem detectie met behulp van de Kinect](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Schouderprobleem%20detectie%20met%20behulp%20van%20de%20Kinect.pdf)
 - Onderzoek waar Kinect camera's worden gebruikt om schouder problemen te detecteren. Dit is voor ons onderzoek relevant. Vooral voor toekomstige onderzoek. Het geeft een beter beeld van wat het uiteindelijke doel zou kunnen zijn. 
 
+[A Random Forest based predictor for medical data classification using feature ranking](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/FeatureRankingbasedRFformedicaldataclassification.pdf)
+- Een random forest model dat kan gebruikt worden om verschillende ziektes te diagnosticeren. Hiervoor gebruiken de onderzoekers feature importance. Kijkend naar de belangrijkste features in de in het model stoppen. Hieruit bleek dat feature importance en feature ranking betere resultaten teruggaf voor de medische wereld. Daardoor konden de onderzoekers het model op een meer verklaarbare manier uitleggen aan de medische wereld.
 
-
-[Introduction To Random Forest Classifier And Step By Step Sklearn Implementation](https://programmerbackpack.com/introduction-to-random-forests-classifier-and-step-by-step-sklearn-implementation/)
--Stap voor stap uitleg van een basis Random Forest model. 
 
 De 3 voorgaande papers, inclusief de papar van Tony en Jeroen 
 
