@@ -180,7 +180,9 @@ Ook heb ik dit voor de oefening RF gedaan. maar dan gericht op de horizontale be
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/RFhorizontaal.PNG?raw=true)
 Hier het [NotebookRF](https://github.com/Timaahb/PortfolioMinorDS/blob/main/Notebooks/FeatureOefeningRF.pdf)voor verdere details! 
 
+
 Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon geven. Aangezien in het plot te zien is dat de datapunten veel te dicht bij elkaar liggen, waardoor er geen goed onderscheid gemaakt kan worden tussen de verschillende categorieën. In dit [NotebookRF](https://github.com/Timaahb/PortfolioMinorDS/blob/main/Notebooks/FeatureOefeningRF.pdf) staat de volledige code beschreven. 
+
 
 
 # Communication
@@ -206,6 +208,8 @@ Ik heb het stukje 4.1 Logistic Regression en 2.2 Labels geschreven. Deze zijn gr
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/4.1Paper.PNG)
 
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/5.3.1Paper.PNG)
+
+Klik [hier](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Paper2020Ortho.pdf) voor het volledige paper.
 
 # Reflection
 
