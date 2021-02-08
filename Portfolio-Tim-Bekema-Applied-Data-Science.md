@@ -180,6 +180,7 @@ De eerste paar maanden was ik vooral geïnteresseerd in de hoogte van de schoude
 Ook heb ik dit voor de oefening RF gedaan. maar dan gericht op de horizontale beweging van de ellenboog, met als rede dat patiënten minder ver naar achteren zouden kunnen bewegen als zij last van een schouder hebben. Hier kwamen helaas slechte resultaten uit en is niet verder meegenomen. 
 
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/RFhorizontaal.PNG?raw=true)
+
 Hier het [NotebookRF](https://github.com/Timaahb/PortfolioMinorDS/blob/main/Notebooks/FeatureOefeningRF.pdf)voor verdere details! 
 
 
