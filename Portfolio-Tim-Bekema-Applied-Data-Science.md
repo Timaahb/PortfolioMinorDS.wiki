@@ -203,7 +203,7 @@ Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon ge
 
 ## Writing paper
 het schrijven van het paper hebben we verdeeld onder de groep. Al hebben we alles samen gerievewed en herschreven weer nodig. 
-Ik heb het stukje 4.1 Logistic Regression en 2.2 Labels geschreven. Deze zijn grammaticaal verbeterd door Jasmijn, Emma en Donna tijdens de gezamenlijke review van het paper. 
+Ik heb het stukje **4.1** Logistic Regression, **2.2** Labels geschreven en **5.3.1** Random Forest. Deze zijn grammaticaal verbeterd door Jasmijn, Emma en Donna tijdens de gezamenlijke review van het paper. 
 
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/2.2Labels.PNG)
 
@@ -220,19 +220,19 @@ Ik vind zelf dat ik voldoende heb gedaan aan het project. Wel vind ik dat sommig
 Daarnaast heb ik ook veel opgestoken van kennis van anderen. Beau en Danny kunnen heel goed programmeren. Sommige van hun oplossingen zou ik zelf nooit over na gedacht hebben. Als er wat ingewikkelds stond in de code wat ik in de eerste instantie niet begreep werd dat goed uitgelegd. Ik kan natuurlijk programmeren dus de uitleg kwam duidelijk op mij over.
 
 
-**S**Het onderzoeken of er modellen zijn die betere resultaten geven dan het OR-ensemble met alle nieuwe features.
+**S** Het onderzoeken of er modellen zijn die betere resultaten geven dan het OR-ensemble met alle nieuwe features.
 
 
-**T**Uitzoeken of Random Forest beter presteert dan het OR-ensemble. Het onderzoeken van de optimale hyperparameters van het Random Forest en kijken hoe het Random Forest zich gedraagt op de testdata 
+**T** Uitzoeken of Random Forest beter presteert dan het OR-ensemble. Het onderzoeken van de optimale hyperparameters van het Random Forest en kijken hoe het Random Forest zich gedraagt op de testdata 
 
 
-**A**Onderzoek naar random forest. Het vinden van een manier op de hyperparameters op een optimale manier te kunnen tunen. Alle bevindeningen bij elkaar gedaan en er een model van opgesteld met de optimale hyperparameters vool onze dataset. 
+**A** Onderzoek naar random forest. Het vinden van een manier op de hyperparameters op een optimale manier te kunnen tunen. Alle bevindeningen bij elkaar gedaan en er een model van opgesteld met de optimale hyperparameters vool onze dataset. 
 
 
-**R**Het creeren van het model ging mij prima af. SKlearn heeft duidelijk documentatie en er staan genoeg voorbeelden op stackoverflow die mij verder hebben kunnen helpen. Het toevoegen van de data duurde wat langer. Vaak kwam dezelfde valueerror naar boven. Gelukkig heb ik dit na een tijdje weten op te lossen. 
+**R** Het creeren van het model ging mij prima af. SKlearn heeft duidelijk documentatie en er staan genoeg voorbeelden op stackoverflow die mij verder hebben kunnen helpen. Het toevoegen van de data duurde wat langer. Vaak kwam dezelfde valueerror naar boven. Gelukkig heb ik dit na een tijdje weten op te lossen. 
 
 
-**R**Ik ben zeer tevreden met de resultaten van het Random Forest. Het model werkt bijzonder goed op de dataset. Iets wat de hele groep in eerste instantie niet had verwacht. Voor volgende keer lijkt het mij handig om deze modellen te maken en te testen met zijn alle. Veel van de verschillende ensemble methodes hadden dezelfde manier van data inladen en uitvoeren. Waardoor wij, zonder dat we het wisten, vaak dezelfde fout hadden in onze codes. Dit is een verbeterpunt voor volgende keer
+**R** Ik ben zeer tevreden met de resultaten van het Random Forest. Het model werkt bijzonder goed op de dataset. Iets wat de hele groep in eerste instantie niet had verwacht. Voor volgende keer lijkt het mij handig om deze modellen te maken en te testen met zijn alle. Veel van de verschillende ensemble methodes hadden dezelfde manier van data inladen en uitvoeren. Waardoor wij, zonder dat we het wisten, vaak dezelfde fout hadden in onze codes. Dit is een verbeterpunt voor volgende keer
 
 
 ## Learning objectives 
@@ -254,7 +254,7 @@ Een voorbeeld in STARR:
 Zoals al eerder genoemd had ik in de opstartfase een beetje opstart problemen. Hier hebben wij na verloop van tijd afspraken overgemaakt. We spraken af dat we elke dag een stand-up gingen houden. Daar vertelde ieder wat hij gedaan had. Na loop van tijd evolueerde het dat de projectgroep de gehele dag in de teams call zat. Zo konden we elkaar helpen waar nodig. Dit zorgt er ook direct voor dat er een sterke band wordt opgebouwd. 
 Ook hebben we vervolgens afgesproken om een retrospective te houden elke vrijdagmiddag. Dit zorgde ervoor dat iedereen zijn of haar opmerkingen kon delen in de groep. Dit gebeurde op een hele open manier waardoor er geen opgekropte irritaties waren in de groep. 
 
-**S** Irraties in de projectgroep die niet werden uitgesproken. Op een gegeven moment waren er iets te veel irraties en moest er wat veranderen om de werksfeer fijn aan te laten voelen. 
+**S** Er waren irritaties in de projectgroep die niet werden uitgesproken. Op een gegeven moment waren er iets te veel irritaties en moest er wat veranderen om de werksfeer fijn aan te laten voelen. 
 
 **T** Hiervoor heeft de groep besloten om toch wekelijkse retrospectives te houden. De taak voor ieder idividiueel was om zijn/haar ergernissen tijdens de retrospective te vermelden. Ook de positieve momenten kunnen vermeld worden.
 
