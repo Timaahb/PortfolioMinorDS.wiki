@@ -108,7 +108,9 @@ De 'Recall' wijst vervolgens naar alle patiënten, dus ook de patiënten die het
 'Accuracy' daarentegen kijkt naar alles. Het totaal aantal goed en fout. Dit was bij ons niet zo een belangrijke meetwaarde aangezien wij als doel hadden zoveel mogelijk échte patiënten uit het model te halen. Vandaar dat de precisie voor ons het belangrijkst was.  
 
 Deze evaluatie is gemaakt op de aparte test set. Deze resultaten worden vergeleken met de resultaten van andere projectgenoten. 
+
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Verschil1234.PNG?raw=true)
+
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Verschil%20234.PNG?raw=true)
 
 De test set bestond uit 25 patiënten die willekeurig gekozen zijn. Dit is handmatig gedaan. Deze patiënten zijn uit de train en validatie set gehaald. Deze is nog nooit gezien door het model.
