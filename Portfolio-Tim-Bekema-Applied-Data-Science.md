@@ -89,7 +89,7 @@ https://builtin.com/data-science/random-forest-algorithm#how
 ## Configuring a model
 Het Random Forest ensemble heeft veel verschillende hyperparameters. Deze kunnen allemaal geoptimaliseerd worden. Om dit handmatig te doen duurt vrij lang. Gelukkig heeft SkLearn een ingebouwde methode om op de meest optimale hyperparameters te komen. Hiervoor heb ik gebruik gemaakt van RandomizedSearchCV uit sklearn.model_selection. Ik heb vervolgens alle hyperparameters opgeschreven . RandomizedSearchCV zoekt vervolgens naar de combinatie die de meest optimale resultaten teruggeeft([Python Code](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/BesteParametersRF.PNG)). Deze heb ik vervolgens toegepast op het daadwerkelijke model. 
 
-[Verwijzing naar code in Notebook](https://datascience.hhs.nl:8888/user/14062615/notebooks/ortho20/Tim/Random%20Forest%20test.ipynb)
+[Het volledige Notebook](https://github.com/Timaahb/PortfolioMinorDS/blob/main/Notebooks/Random%20Forest/RandomForest.pdf)
 
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/BesteParameters2.PNG?raw=true)
 
