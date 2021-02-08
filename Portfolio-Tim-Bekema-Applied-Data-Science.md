@@ -174,9 +174,9 @@ De eerste paar maanden was ik vooral geïnteresseerd in de hoogte van de schoude
 Ook heb ik dit voor de oefening RF gedaan. maar dan gericht op de horizontale beweging van de ellenboog, met als rede dat patiënten minder ver naar achteren zouden kunnen bewegen als zij last van een schouder hebben. Hier kwamen helaas slechte resultaten uit en is niet verder meegenomen. 
 
 ![](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/RFhorizontaal.PNG?raw=true)
-Hier het [NotebookRF](https://datascience.hhs.nl:8888/user/14062615/notebooks/ortho20/Tim/RF%20features.ipynb)voor verdere details! 
+Hier het [NotebookRF](https://github.com/Timaahb/PortfolioMinorDS/blob/main/Notebooks/FeatureOefeningRF.pdf)voor verdere details! 
 
-Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon geven. Aangezien in het plot te zien is dat de datapunten veel te dicht bij elkaar liggen, waardoor er geen goed onderscheid gemaakt kan worden tussen de verschillende categorieën. In dit [NotebookRF](https://datascience.hhs.nl:8888/user/14062615/notebooks/ortho20/Tim/RF%20features.ipynb) staat de volledige code beschreven. 
+Het is duidelijk te zien dat deze feature geen doorslaggevende resultaten kon geven. Aangezien in het plot te zien is dat de datapunten veel te dicht bij elkaar liggen, waardoor er geen goed onderscheid gemaakt kan worden tussen de verschillende categorieën. In dit [NotebookRF](https://github.com/Timaahb/PortfolioMinorDS/blob/main/Notebooks/FeatureOefeningRF.pdf) staat de volledige code beschreven. 
 
 
 # Communication
