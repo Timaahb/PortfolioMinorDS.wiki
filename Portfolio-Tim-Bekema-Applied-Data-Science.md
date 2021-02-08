@@ -230,18 +230,30 @@ Daarnaast heb ik ook veel opgestoken van kennis van anderen. Beau en Danny kunne
 
 
 ## Learning objectives 
-Zoals eerder gemeld had ik in de opstartfase een tikkeltje te rustig aangedaan. Daar hebben we als groep ook goed over gesproken. Zo heb ik mij ook aangepast. Er moet natuurlijk een fijne omgeving worden gecreëerd om intensief samen te werken met een groep voor 6 maanden. Dit is ook gelukt. Verder heb ik veel geleerd op welke manier er naar data gekeken word. Ik was altijd al geïnteresseerd in data science  maar had niet verwacht dat er nog zo veel meer achter zat. Het hele proces tot hoe je uiteindelijk op een werkend model komt trekt mij bijzonder aan. Ik heb veel geleerd van de datacamp cursusses, al waren die op een laag niveau voor mensen die al ervaring hebben met programmeren. Ik had ook niet eerder gehoord van over- en underfitten. Al klint het natuurlijk heel logisch als je er van gehoord hebt. Deze kennis heb ik ook kunnen toepassen op het project. Onze dataset was zeer klein waardoor de kans op overfitten zeer aanwezig was. 
+Zoals eerder gemeld had ik in de opstartfase een tikkeltje te rustig aangedaan. Daar hebben we als groep ook goed over gesproken. Zo heb ik mij ook aangepast. Er moet natuurlijk een fijne omgeving worden gecreëerd om intensief samen te werken met een groep voor 6 maanden. Dit is ook gelukt. Verder heb ik veel geleerd op welke manier er naar data gekeken word. Ik was altijd al geïnteresseerd in data science  maar had niet verwacht dat er nog zo veel meer achter zat. Het hele proces tot hoe je uiteindelijk op een werkend model komt trekt mij bijzonder aan. Ik heb veel geleerd van de datacamp cursusses, al waren die op een laag niveau voor mensen die al ervaring hebben met programmeren. Ik had ook niet eerder gehoord van over- en underfitten. Al klint het natuurlijk heel logisch als je er van gehoord hebt. Deze kennis heb ik ook kunnen toepassen op het project. Onze dataset was zeer klein waardoor de kans op overfitten zeer aanwezig was. Na een paar maanden colleges en datacamp kon ik python notebooks schrijven en gebruik maken van de nieuwe technieken die zijn geleerd. Een van mijn doelen was om zelf een model te maken dat ook werkt op onze data. 
+Een voorbeeld in STARR:
+
+**S** Om het OR-Ensemble te vergrijken moesten er verschillende State-Of-The-Art modellen gemaakt worden. Deze moesten getrained, gevalideerd en getest worden. De paper van Jeroen en Tony gaf al een paar voorbeelden van ensembles. Het commentaar op die paper was dat die methodes niet waren getuned met de juiste hyperparameters. Ik koos ervoor om mij te focussen op het Random Forest model. 
+
+**T** Het toepassen van het Random Forest model met de juiste hyperparameters. Deze kunnen natuurlijk niet willekeurig worden ingevuld. Hier moest ik onderzoek naar doen en vervolgens toepassen. 
+
+**A** Informatie opzoeken over een random forest en wat de hyperparameters nou precies betekenen. Dit vervolgens toepassen op de data. Nadat het model getrained en gevalideerd was heb ik dit getest op de ongeziene testdata. 
+
+**R** Ik ben zeer tevereden met het resultaat. Op de test data werkt het random forest met de aangepaste parameters zelfs iets beter dan het OR-ensemble. Al is dat verschil te verwaarlozen door te kleine dataset. 
+
+**R** Volgende keer zou ik nog dieper op het random forest in willen gaan. Ook moet ik leren om beter het model te kunnen visualiseren. Dit had ik niet gedaan waardoor het bestand iets moeilijker te lezen is. Om dit ietwat te verbeteren heb ik er confusion matricen en één tree uit laten printen.  
+
 
 ## Group objectives 
 Zoals al eerder genoemd had ik in de opstartfase een beetje opstart problemen. Hier hebben wij na verloop van tijd afspraken overgemaakt. We spraken af dat we elke dag een stand-up gingen houden. Daar vertelde ieder wat hij gedaan had. Na loop van tijd evolueerde het dat de projectgroep de gehele dag in de teams call zat. Zo konden we elkaar helpen waar nodig. Dit zorgt er ook direct voor dat er een sterke band wordt opgebouwd. 
 Ook hebben we vervolgens afgesproken om een retrospective te houden elke vrijdagmiddag. Dit zorgde ervoor dat iedereen zijn of haar opmerkingen kon delen in de groep. Dit gebeurde op een hele open manier waardoor er geen opgekropte irritaties waren in de groep. 
 
-**S** Uitzoeken van hoe de hyperparameter f in elkaar steekt samen met Jasmijn. 
+**S** Irraties in de projectgroep die niet werden uitgesproken. Op een gegeven moment waren er iets te veel irraties en moest er wat veranderen om de werksfeer fijn aan te laten voelen. 
 
-**T** Code van Jeroen en Tony uitpluizen om achter de juist definitie te komen. 
+**T** Hiervoor heeft de groep besloten om toch wekelijkse retrospectives te houden. De taak voor ieder idividiueel was om zijn/haar ergernissen tijdens de retrospective te vermelden. Ook de positieve momenten kunnen vermeld worden.
 
-**A** Dit lukte niet op het eerste ogenblik. Vervoglens contact met Jeroen op genomen zodat wij duidelijke uitleg over de hyperparameter f konden krijgen. 
+**A** Tijdens de retrospective serieus de punten die je dwarszitten opschrijven. Hierover vervolgens zonder irritatie te discussiëren en het uit te spreken  
 
-**R** Dit resulteerde dat Jasmijn en ik allebei de factor begrepen en konden uitleggen aan de rest van de groep. Hierop zijn visualisaties gemaakt en keuzen om de hyperparameter te tunen. 
+**R** Het resultaat was perfect. Er werden verschillende afspraken gemaakt en irritaties werden opzij gezet. 
 
-**R** Ik kon fijn samenwerken met Jasmijn dus daar zou ik niks aan veranderen. Wel zouden we direct contact op hadden moeten zoeken. Dat had ons een middag zoeken bespaart! 
+**R** Ik ging vaak akkoord met afspraken die werden ingesteld tijdens de retrospectives. Bij nader inzien had ik op sommige onderwerpen toch anders moeten reageren omdat mijn manier van werken anders. Dit heb ik uiteindelijk gedaan en bleek helemaal geen probleem te zijn. 
