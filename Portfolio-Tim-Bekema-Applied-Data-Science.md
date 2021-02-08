@@ -252,7 +252,7 @@ Een voorbeeld in STARR:
 
 ## Group objectives 
 Zoals al eerder genoemd had ik in de opstartfase een beetje opstart problemen. Hier hebben wij na verloop van tijd afspraken overgemaakt. We spraken af dat we elke dag een stand-up gingen houden. Daar vertelde ieder wat hij gedaan had. Na loop van tijd evolueerde het dat de projectgroep de gehele dag in de teams call zat. Zo konden we elkaar helpen waar nodig. Dit zorgt er ook direct voor dat er een sterke band wordt opgebouwd. 
-Ook hebben we vervolgens afgesproken om een retrospective te houden elke vrijdagmiddag. Dit zorgde ervoor dat iedereen zijn of haar opmerkingen kon delen in de groep. Dit gebeurde op een hele open manier waardoor er geen opgekropte irritaties waren in de groep. 
+Ook hebben we vervolgens afgesproken om een retrospective te houden elke vrijdagmiddag. Dit zorgde ervoor dat iedereen zijn of haar opmerkingen kon delen in de groep. Dit gebeurde op een hele open manier waardoor er geen opgekropte irritaties waren in de groep. Het grootste doel van onze projectgroep is natuurlijk om een mooi en duidelijke paper in te leveren waar onze resultaten goed in beschreven worden. Ik heb nog nooit zo lang met een groep in overleg gezeten voor een paper. Nakijken, dubbelchecken en nogmaals dubbelchecken heeft uiteindelijk goed gewerkt. Dat is ook iets wat ik mijzelf aan moet leren om dat ook voor individuele projecten te doen. 
 
 **S** Er waren irritaties in de projectgroep die niet werden uitgesproken. Op een gegeven moment waren er iets te veel irritaties en moest er wat veranderen om de werksfeer fijn aan te laten voelen. 
 
