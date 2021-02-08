@@ -150,6 +150,9 @@ De eerste periode van het project bestond vooral uit literatuur onderzoek. Dit o
 [Predicting disease risks from highly imbalanced data using random forest](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Predicting%20disease%20risks%20from%20highly%20imbalanced%20data%20using%20random%20forest.pdf)
 - Random Forest dat wordt gebruikt om het individuele risico op ziektes op basis van het medisch verleden van een patiënt. In dit geval is de data set net gebalanceerd. Dat slaat ook op onze dataset. Aangezien de controlegroep kleiner is dan de patiëntengroep. Interessant om te lezen dat de onderzoekers het hebben opgelost met Random Sub Sampling Ook maakt dit onderzoek de vergelijking tussen het SVM en Bagging. Twee van de modellen die ook zijn toegepast in ons onderzoek. 
 
+[Problems with Inliers](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/Problems%20with%20%20inliers.pdf)
+- Dit artikel legt het verschil uit tussen inliers en outliers. Op het eerste oog leek dit een zeer interresant artikel, later bleek dat ik hier verder weinig aan had. Hier artikel geeft voorbeelden in plotjes over de verschillen van inliers en outliers en wat voor effect deze kunnen hebben. Het artikel beschrijft verschillende manier om te werken met data waar veel 'inliers' in zitten. 
+
 De 3 voorgaande papers, inclusief de papar van Tony en Jeroen 
 
 [One-Sided Clissification for Interpretable Predictions](https://github.com/Timaahb/PortfolioMinorDS/blob/main/DS/ortho.pdf)
